@@ -19,7 +19,7 @@
 
 <a href="http://www.github.com/primsajun"><img src="https://github-readme-streak-stats.herokuapp.com/?user=primsajun&stroke=a855f7&background=FFFFFF&ring=FF0000&fire=FF0000&currStreakNum=FF0000&currStreakLabel=22c55e&sideNums=a855f7&sideLabels=a855f7&dates=a855f7&hide_border=true" /></a> 
 
-
+<a href="http://www.github.com/primsajun"><img src="https://github-readme-activity-graph.vercel.app/graph?username=primsajun&bg_color=1c1917&color=ffffff&line=14b8a6&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
 
 <a href="https://github.com/primsajun" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=primsajun&langs_count=10&title_color=22c55e&text_color=a855f7&icon_color=6366f1&bg_color=000000&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
